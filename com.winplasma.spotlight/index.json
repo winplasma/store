@@ -1,0 +1,19 @@
+[
+  {
+    "id": "com.winplasma.spotlight",
+    "name": "Spotlight",
+    "author": "WinPlasma",
+    "authorLink": "https://github.com/winplasma",
+    "version": "1.0.0",
+    "description": "A macOS-style Spotlight search for launching apps and finding files.",
+    "downloadUrl": "https://github.com/winplasma/store/releases/download/v1.0.0/com.winplasma.spotlight.zip",
+    "repoLink": "https://github.com/winplasma/spotlight",
+    "thumbnailUrl": "https://raw.githubusercontent.com/winplasma/store/main/thumbnails/spotlight.png",
+    "type": "Plugin",
+    "tags": ["search", "spotlight"],
+    "minHostVersion": "1.0.0",
+    "size": "200KB",
+    "license": "MIT",
+    "publishedAt": "2026-08-20T00:00:00Z"
+  }
+]

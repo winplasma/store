@@ -1,0 +1,18 @@
+[
+  {
+    "id": "com.user.spotlight.calculator",
+    "name": "Calculator Extension",
+    "author": "MathGeek",
+    "authorLink": "https://github.com/MathGeek",
+    "version": "1.0.0",
+    "description": "Evaluate math expressions directly inside Spotlight.",
+    "downloadUrl": "https://github.com/MathGeek/spotlight-calc/releases/download/v1.0.0/com.user.spotlight.calculator.zip",
+    "repoLink": "https://github.com/MathGeek/spotlight-calc",
+    "type": "Extension",
+    "tags": ["math", "calculator", "spotlight"],
+    "minHostVersion": "1.0.0",
+    "size": "50KB",
+    "license": "MIT",
+    "dependencies": ["com.winplasma.spotlight"]
+  }
+]
